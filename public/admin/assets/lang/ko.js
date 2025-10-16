@@ -1,0 +1,18 @@
+export default {
+    "choose": "선택",
+    "enterKeyword": "키워드를 입력하세요",
+    "all": "전체",
+    "success": "성공",
+    "fail": "실패",
+    "warning": "경고",
+    "pleaseReload": "페이지를 다시 로드해주세요",
+    "notify": "알림",
+    "pleaseChooseRecord": "레코드를 선택하세요",
+    "apply": "적용",
+    "alertConfirm": "실행하시겠습니까?",
+    "pdf": "PDF",
+    "print": "인쇄",
+    "copy": "복사",
+    "reset": "초기화",
+    "reload": "새로고침",
+}

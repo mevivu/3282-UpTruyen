@@ -1,0 +1,18 @@
+export default {
+    "choose": "Choose",
+    "enterKeyword": "Enter keyword",
+    "all": "All",
+    "success": "Success",
+    "fail": "Failure",
+    "warning": "Warning",
+    "pleaseReload": "Please reload the page",
+    "notify": "Notification",
+    "pleaseChooseRecord": "Please choose a record",
+    "apply": "Apply",
+    "alertConfirm": "Do you want to proceed?",
+    "pdf": "PDF",
+    "print": "Print",
+    "copy": "Copy",
+    "reset": "Reset",
+    "reload": "Reload",
+}

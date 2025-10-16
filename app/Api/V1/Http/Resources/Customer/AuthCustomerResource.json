@@ -1,0 +1,30 @@
+{
+    "status": 200,
+    "message": "Đăng nhập thành công",
+    "access_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0L2NvcmV0YWl4ZS9hcGkvdjEvZW1wbG95ZWVzL2xvZ2luIiwiaWF0IjoxNzI3MTEzMjUzLCJleHAiOjE3MjcxMTY4NTMsIm5iZiI6MTcyNzExMzI1MywianRpIjoiRGpzYWh5MlVlM1hQc3N6TyIsInN1YiI6IjEiLCJwcnYiOiIzMjk2M2E2MDZjMmYxNzFmMWMxNDMzMWU3Njk3NjZjZDU5MTJlZDE1IiwibGFzdG5hbWUiOiJOZ3V54buFbiBQaMO6YyIsImZpcnN0bmFtZSI6Ik5ow6JuIiwiYnVzaW5lc3MiOjEsInNlcnZpY2UiOjEsInBob25lIjpudWxsLCJlbWFpbCI6bnVsbCwiYWRkcmVzcyI6bnVsbH0.oinHSwIom6gxo8um6FzHMix42itIJBoocJ0xGthMIcI",
+    "token_type": "bearer",
+    "expires_in": 3600,
+    "customer": {
+        "id": 1,
+        "username": "nhan777000",
+        "customer_lastname": "Nguyễn Văn",
+        "customer_firstname": "Nhân",
+        "customer_phone": "0707070999",
+        "customer_email": "nhan772000@gmail.com",
+        "customer_address": null,
+        "customer_birthday": null,
+        "customer_gender": 0,
+        "customer_citizenid_number": null,
+        "customer_citizenid_date": null,
+        "customer_citizenid_place": null,
+        "customer_citizenid_imagefront": null,
+        "customer_citizenid_imageback": null,
+        "customer_avatar": "http://localhost/coretaixestorefile/10-2024/66ffda4437a76.jpg",
+        "customer_description": null,
+        "customer_deviceToken": null,
+        "created_by": null,
+        "updated_by": 1,
+        "created_at": "2024-10-02T19:34:30.000000Z",
+        "updated_at": "2024-10-04T12:06:46.000000Z"
+    }
+}

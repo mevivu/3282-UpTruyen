@@ -1,0 +1,23 @@
+{
+    "status": 200,
+    "message": "Thực hiện thành công.",
+    "data": {
+        "restaurants": [
+            {
+                "id": 11,
+                "name": "Nhà hàng RIO",
+                "avatar": "https://cdn.datgi.com/03-2025/67e66b2bc9df6.jpg"
+            },
+            {
+                "id": 13,
+                "name": "Nhà hàng SubRIO",
+                "avatar": "https://cdn.datgi.com/03-2025/67e673c844d06.jpg"
+            },
+            {
+                "id": 15,
+                "name": "Nhà hàng SubRIO",
+                "avatar": "https://cdn.datgi.com/03-2025/67e67dfe09aa2.jpg"
+            }
+        ]
+    }
+}

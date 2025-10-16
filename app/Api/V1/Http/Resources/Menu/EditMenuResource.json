@@ -1,0 +1,64 @@
+{
+    "status": 200,
+    "message": "Thực hiện thành công.",
+    "data": {
+        "menu": {
+            "id": 1,
+            "name": "Cà phê",
+            "restaurants": {
+                "id": 11,
+                "name": "Nhà hàng RIO",
+                "avatar": "https://cdn.datgi.com/03-2025/67e66b2bc9df6.jpg"
+            },
+            "foods": [
+                {
+                    "id": 2,
+                    "name": "Cà phê sữa đá",
+                    "price": 20000,
+                    "description": "Cà phê sữa đá",
+                    "avatar": "https://cdn.datgi.com/03-2025/67e11ac945662.jpg",
+                    "menus": [
+                        1
+                    ],
+                    "option_categories": [
+                        {
+                            "id": 4,
+                            "name": "Mức đá",
+                            "is_required": 1,
+                            "max_selectable": 1,
+                            "options": [
+                                {
+                                    "id": 6,
+                                    "name": "Đá riêng",
+                                    "unit_price": 0
+                                },
+                                {
+                                    "id": 7,
+                                    "name": "Ít đá",
+                                    "unit_price": 0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "restaurants": [
+            {
+                "id": 11,
+                "name": "Nhà hàng RIO",
+                "avatar": "https://cdn.datgi.com/03-2025/67e66b2bc9df6.jpg"
+            },
+            {
+                "id": 13,
+                "name": "Nhà hàng SubRIO",
+                "avatar": "https://cdn.datgi.com/03-2025/67e673c844d06.jpg"
+            },
+            {
+                "id": 15,
+                "name": "Nhà hàng SubRIO",
+                "avatar": "https://cdn.datgi.com/03-2025/67e67dfe09aa2.jpg"
+            }
+        ]
+    }
+}

@@ -1,0 +1,5 @@
+@include('errors.partials.common', [
+    'code' => 404,
+    'title' => 'Không tìm thấy trang',
+    'message' => 'Trang bạn đang tìm kiếm không tồn tại.',
+])

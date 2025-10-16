@@ -1,0 +1,22 @@
+{
+    "status": 200,
+    "message": "Thực hiện thành công.",
+    "data": {
+        "name": "Home page",
+        "desc": "321",
+        "items": [
+            {
+                "title": "slider 1",
+                "link": "#",
+                "image": "http://localhost/topzone/public/uploads/files/img-catesound.png",
+                "mobile_image": "http://localhost/topzone/public/uploads/files/airpods-2268.jpeg"
+            },
+            {
+                "title": "slider 2",
+                "link": "#",
+                "image": "http://localhost/topzone/public/uploads/files/mac.png",
+                "mobile_image": "http://localhost/topzone/public/uploads/files/mac.png"
+            }
+        ]
+    }
+}

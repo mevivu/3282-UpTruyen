@@ -1,0 +1,99 @@
+{
+    "status": 200,
+    "message": "Thực hiện thành công.",
+    "data": {
+        "post_categories": [
+            {
+                "id": 3,
+                "name": "Chuyên mục ĐẶT GÌ",
+                "posts": [
+                    {
+                        "id": 4,
+                        "title": "BÀI VIẾT CỦA ĐẶT GÌ",
+                        "slug": "bai-viet-cua-dat-gi",
+                        "image": "https://cdn.datgi.com/04-2025/67eea14629f13.jpg",
+                        "is_featured": 1,
+                        "excerpt": "BÀI VIẾT CỦA ĐẶT GÌ",
+                        "posted_at": "2025-04-03 21:55:00"
+                    }
+                ]
+            }
+        ],
+        "promotion_posts": [
+            {
+                "id": 3,
+                "title": "BÀI VIẾT KHUYẾN MÃI CỦA ĐẶT GÌ",
+                "slug": "bai-viet-khuyen-mai-cua-dat-gi",
+                "image": "https://cdn.datgi.com/04-2025/67ee9a96b4101.jpg",
+                "is_featured": 1,
+                "excerpt": "BÀI VIẾT KHUYẾN MÃI CỦA ĐẶT GÌ",
+                "content": "<p>B&Agrave;I VIẾT KHUYẾN M&Atilde;I CỦA ĐẶT G&Igrave;</p>",
+                "posted_at": "2025-04-03 21:27:54"
+            }
+        ],
+        "order_summary": {
+            "total_orders": 1,
+            "pending_orders": 0,
+            "completed_orders": 0,
+            "canceled_orders": 0,
+            "total_income": 0,
+            "avg_rating": 5,
+            "current_order": {
+                "id": 464,
+                "order_customer": 1,
+                "order_emplopyee": {
+                    "id": 3,
+                    "name": "Nguyễn Phúc Nhân",
+                    "phone": "0808070444"
+                },
+                "order_business": {
+                    "id": 1,
+                    "name": "Boss Travel"
+                },
+                "order_restaurant": {
+                    "id": 11,
+                    "name": "Nhà hàng RIO"
+                },
+                "order_service": {
+                    "id": 7,
+                    "name": "Dịch vụ giao đồ ăn"
+                },
+                "order_customer_name": "Nguyễn Văn Thuận",
+                "order_customer_phone": "0707070444",
+                "order_customer_email": "kh@gmail.com",
+                "order_customer_address": "123 Trần Quang Cơ",
+                "order_customer_gender": 1,
+                "order_customer_birthday": null,
+                "order_customer_note": null,
+                "order_fromlocation": "Nhà hàng Maris - Hẻm 618 Quang Trung, Phường 11, Gò Vấp, Hồ Chí Minh, Việt Nam",
+                "order_fromlocation_latitude": "10.8365189",
+                "order_fromlocation_longitude": "106.6614425",
+                "order_tolocation": [
+                    {
+                        "order_id": 464,
+                        "order_tolocation_name": "1a Trần Phú, Vũng Tàu, Ba Ria - Vung Tau, Vietnam",
+                        "order_tolocation_latitude": "10.3553566",
+                        "order_tolocation_longitude": "107.0613146",
+                        "order_tolocation_order": 1
+                    }
+                ],
+                "order_total_distance": null,
+                "order_estimated_time": null,
+                "order_processing_time": null,
+                "order_status": 6,
+                "order_food_status": 3,
+                "order_payment_status": 1,
+                "order_total_amount": null,
+                "order_food_total_amount": null,
+                "order_cancel_reason": null,
+                "order_images": null,
+                "order_description": null,
+                "order_problem": [],
+                "price_inquiry_expiration": null,
+                "order_price_inquiry": [],
+                "created_at": "22:52, 27/03/2025",
+                "updated_at": "22:56, 29/03/2025"
+            }
+        }
+    }
+}

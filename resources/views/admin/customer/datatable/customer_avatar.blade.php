@@ -1,0 +1,1 @@
+<img src="{{ ($customer_avatar != null)?asset($customer_avatar):asset('public/admin/assets/images/noavatar.jpg') }}" class="rounded mx-auto d-block" style="width: 50px" alt="{{ __('Hình ảnh') }}">

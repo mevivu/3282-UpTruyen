@@ -1,0 +1,151 @@
+{
+    "status": 200,
+    "message": "Thực hiện thành công.",
+    "data": [
+        {
+            "business_id": 1,
+            "setting_name": "bikedriver_commission",
+            "setting_value": "70"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "bikedriver_basedistance",
+            "setting_value": "5"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "bikedriver_distance_todiscount",
+            "setting_value": "14"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "bikedriver_basefare",
+            "setting_value": "20000"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "bikedriver_rateperkm",
+            "setting_value": "22000"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "bikedriver_rateperkm_discount",
+            "setting_value": "19000"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "cardriver_commission",
+            "setting_value": "80"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "cardriver_basedistance",
+            "setting_value": "10"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "cardriver_distance_todiscount",
+            "setting_value": "30"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "cardriver_basefare",
+            "setting_value": "30000"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "cardriver_rateperkm",
+            "setting_value": "30000"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "cardriver_rateperkm_discount",
+            "setting_value": "35000"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "food_delivery_commission",
+            "setting_value": "90"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "food_delivery_basedistance",
+            "setting_value": "3"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "food_delivery_distance_todiscount",
+            "setting_value": "7"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "food_delivery_basefare",
+            "setting_value": "10000"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "food_delivery_rateperkm",
+            "setting_value": "8000"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "food_delivery_rateperkm_discount",
+            "setting_value": "7000"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "housecleaner_commission",
+            "setting_value": "70"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "housecleaner_rate",
+            "setting_value": "150000"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "electricalrepair_commission",
+            "setting_value": "70"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "electricalrepair_rate",
+            "setting_value": "150000"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "electricalrepair_expiration",
+            "setting_value": "5"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "hvacrepair_commission",
+            "setting_value": "69.99"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "hvacrepair_rate",
+            "setting_value": "150000"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "hvacrepair_expiration",
+            "setting_value": "6"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "waterproofingservice_commission",
+            "setting_value": "70"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "waterproofingservice_rate",
+            "setting_value": "150000"
+        },
+        {
+            "business_id": 1,
+            "setting_name": "waterproofingservice_expiration",
+            "setting_value": "5"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "status": 200,
+    "message": "Thực hiện thành công.",
+    "data": [
+        {
+            "id": 8,
+            "title": "BÀI VIẾT BÌNH THƯỜNG CỦA BOSS TRAVEL",
+            "slug": "bai-viet-binh-thuong-cua-boss-travel",
+            "image": "https://cdn.datgi.com/04-2025/67ef592e412aa.jpg",
+            "is_featured": 1,
+            "excerpt": "BÀI VIẾT BÌNH THƯỜNG CỦA BOSS TRAVEL",
+            "content": "<p>BÀI VIẾT BÌNH THƯỜNG CỦA BOSS TRAVEL</p>",
+            "posted_at": "2025-04-04 10:59:40"
+        }
+    ]
+}

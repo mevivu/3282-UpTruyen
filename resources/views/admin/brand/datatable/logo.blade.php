@@ -1,0 +1,1 @@
+<img src="{{ ($logo != null)?asset($logo):asset('public/admin/assets/images/noavatar.jpg') }}" class="rounded mx-auto d-block" style="width: 50px" alt="{{ __('Hình ảnh') }}" onclick="showFullImage(this)">

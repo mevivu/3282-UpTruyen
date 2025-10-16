@@ -1,0 +1,107 @@
+{
+    "status": 200,
+    "message": "Thực hiện thành công.",
+    "data": {
+        "post_categories": [
+            {
+                "id": 2,
+                "name": "Chuyên mục RIO",
+                "parents": [],
+                "posts": [
+                    {
+                        "id": 2,
+                        "title": "BÀI VIẾT RIO",
+                        "slug": "bai-viet-rio",
+                        "image": "https://cdn.datgi.com/03-2025/67e9489e33b37.jpg",
+                        "is_featured": 1,
+                        "excerpt": "BÀI VIẾT RIO",
+                        "posted_at": "2025-03-30 20:35:24"
+                    },
+                    {
+                        "id": 1,
+                        "title": "Hoạt động tình nguyện Lan Tỏa Yêu Thương",
+                        "slug": "hoat-dong-tinh-nguyen-lan-toa-yeu-thuong",
+                        "image": "https://cdn.datgi.com/03-2025/67e94cbd843c8.jpg",
+                        "is_featured": 1,
+                        "excerpt": "Trong tháng này, tập thể nhân viên của shop đã cùng nhau tham gia vào hoạt động tình nguyện với mong muốn góp phần giúp đỡ cộng đồng và lan tỏa những giá trị tốt đẹp.",
+                        "posted_at": "2025-03-30 20:53:01"
+                    },
+                    {
+                        "id": 3,
+                        "title": "Bài viết ngẫu nhiên 1",
+                        "slug": "bai-viet-ngau-nhien-1",
+                        "image": "https://cdn.datgi.com/03-2025/random1.jpg",
+                        "is_featured": 0,
+                        "excerpt": "Nội dung bài viết ngẫu nhiên 1",
+                        "posted_at": "2025-03-31 10:00:00"
+                    },
+                    {
+                        "id": 4,
+                        "title": "Bài viết ngẫu nhiên 2",
+                        "slug": "bai-viet-ngau-nhien-2",
+                        "image": "https://cdn.datgi.com/03-2025/random2.jpg",
+                        "is_featured": 0,
+                        "excerpt": "Nội dung bài viết ngẫu nhiên 2",
+                        "posted_at": "2025-03-31 11:00:00"
+                    }
+                ]
+            }
+        ],
+        "services": [
+            {
+                "id": 1,
+                "name": "Tài xế xe máy",
+                "icon": "Motorcycle",
+                "problems": []
+            },
+            {
+                "id": 2,
+                "name": "Tài xế ô tô 4 chỗ",
+                "icon": "Directions Car",
+                "problems": []
+            },
+            {
+                "id": 3,
+                "name": "Dịch vụ vệ sinh nhà",
+                "icon": "Mop",
+                "problems": []
+            },
+            {
+                "id": 4,
+                "name": "Thợ sửa điện",
+                "icon": "Electric Bolt",
+                "problems": []
+            },
+            {
+                "id": 5,
+                "name": "Thợ sửa điện lạnh",
+                "icon": "Construction",
+                "problems": []
+            },
+            {
+                "id": 6,
+                "name": "Dịch vụ chống thấm",
+                "icon": "Water Damage",
+                "problems": []
+            },
+            {
+                "id": 7,
+                "name": "Dịch vụ giao đồ ăn",
+                "icon": "Local Dining",
+                "problems": []
+            }
+        ],
+        "promotion_posts": [
+            {
+                "id": 3,
+                "title": "BÀI VIẾT KHUYẾN MÃI CỦA ĐẶT GÌ",
+                "slug": "bai-viet-khuyen-mai-cua-dat-gi",
+                "image": "https://cdn.datgi.com/04-2025/67ee9a96b4101.jpg",
+                "is_featured": 1,
+                "excerpt": "BÀI VIẾT KHUYẾN MÃI CỦA ĐẶT GÌ",
+                "content": "<p>B&Agrave;I VIẾT KHUYẾN M&Atilde;I CỦA ĐẶT G&Igrave;</p>",
+                "posted_at": "2025-04-03 21:27:54"
+            }
+        ]
+    }
+}

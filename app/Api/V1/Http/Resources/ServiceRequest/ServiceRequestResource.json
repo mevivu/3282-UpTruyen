@@ -1,0 +1,42 @@
+{
+    "status": 200,
+    "message": "success",
+    "data": {
+        "id": 1,
+        "vehicle_id": 1,
+        "service_id": 1,
+        "customer_id": 1,
+        "note": "Cần kiểm tra động cơ",
+        "images": [
+            "http://localhost/public/uploads/service_requests/abc123.jpg",
+            "http://localhost/public/uploads/service_requests/def456.jpg"
+        ],
+        "status": "pending",
+        "status_text": "Chờ xử lý",
+        "vehicle_condition_note": "Xe có tiếng kêu lạ",
+        "date": "2024-01-15 10:00:00",
+        "created_at": "2024-01-10 09:00:00",
+        "updated_at": "2024-01-10 09:00:00",
+        "vehicle": {
+            "id": 1,
+            "license_plate": "30A-12345",
+            "name": "Toyota Camry 2023",
+            "brand": {
+                "id": 1,
+                "name": "Toyota"
+            }
+        },
+        "service": {
+            "id": 1,
+            "name": "Bảo dưỡng định kỳ",
+            "description": "Bảo dưỡng định kỳ 6 tháng",
+            "price": 500000
+        },
+        "customer": {
+            "id": 1,
+            "name": "Nguyễn Văn A",
+            "phone": "0123456789",
+            "email": "nguyenvana@example.com"
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "status": 200,
+    "message": "Thực hiện thành công.",
+    "data": [
+        {
+            "id": 1,
+            "name": "Cà phê",
+            "restaurant_id": [
+                4,
+                3
+            ]
+        }
+    ]
+}

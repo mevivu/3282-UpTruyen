@@ -1,0 +1,13 @@
+{
+    "status": 200,
+    "message": "Thực hiện thành công.",
+    "data": {
+        "id": 12,
+        "title": "123",
+        "short_message": "The standard Lorem Ipsum passage, used since the 1500s",
+        "message": "<p>123</p>",
+        "avatar": "http://localhost:8080/datgi/userfiles/1/images/z6505460416034_2eb1aa04a8a264bfc67bcd2c23d84afb.jpg",
+        "is_read": true,
+        "created_at": "2025-04-16T07:56:00.000000Z"
+    }
+}

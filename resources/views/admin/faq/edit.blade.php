@@ -1,0 +1,23 @@
+@extends('admin.layouts.master')
+@push('libs-css')
+@endpush
+@section('content')
+    <div class="page-body">
+        <div class="container-xl">
+            <x-form :action="route('admin.faq.update')" type="put" :validate="true">\
+                <input type="hidden" name="id" value="{{ $instance->id }}" />
+                <div class="row justify-content-center">
+                    @include('admin.faq.forms.edit-left')
+                    @include('admin.faq.forms.edit-right')
+                </div>
+            </x-form>
+        </div>
+    </div>
+@endsection
+
+@push('libs-js')
+@endpush
+
+@push('custom-js')
+    <script src="{{ asset('/public/libs/ckeditor/ckeditor.js') }}"></script>
+@endpush
