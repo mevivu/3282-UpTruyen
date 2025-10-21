@@ -13,6 +13,16 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
+Route::controller(App\Http\Controllers\User\Home\HomeController::class)
+    ->prefix('/')
+    ->as('home.')
+    ->group(function () {
+        Route::get('/', 'index')->name('index');
+        Route::get('/category', 'category')->name('category');
+        Route::get('/story', 'story')->name('story');
+        Route::get('/story/chapter', 'chapter')->name('story.chapter');
+    });
+
 // employee-reset-password
 Route::controller(App\Http\Controllers\Employee\ResetPasswordController::class)
     ->prefix('/employee-reset-password')
