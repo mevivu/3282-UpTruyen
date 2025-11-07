@@ -1,0 +1,1 @@
+<x-link :href="route('admin.novel_chapter.index', $id)" :title="__('Danh sách chương')"/>

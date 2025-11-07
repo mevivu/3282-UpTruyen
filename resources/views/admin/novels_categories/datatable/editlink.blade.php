@@ -1,0 +1,1 @@
+<x-link :href="route('admin.novel_category.edit', $id)" :title="$name"/>

@@ -156,7 +156,7 @@ trait AdminResponse
      * @param Closure $deleteFunction The closure function that performs the delete operation.
      * @return RedirectResponse
      */
-    public function handleDeleteResponse($id, Closure $deleteFunction, ?string $indexRoute = null): RedirectResponse
+    public function handleDeleteResponse($id, Closure $deleteFunction, ?string $indexRoute = null, $route_2_id = null): RedirectResponse
     {
         DB::beginTransaction();
 
@@ -165,6 +165,7 @@ trait AdminResponse
 
             if ($response) {
                 DB::commit();
+                if($route_2_id != null) return $indexRoute ? redirect($indexRoute)->with('success', __('success')) : back()->with('success', __('success'));
                 return $indexRoute ? to_route($indexRoute)->with('success', __('success')) : back()->with('success', __('success'));
             }
 

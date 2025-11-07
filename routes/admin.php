@@ -42,30 +42,6 @@ Route::group(['middleware' => ['admin.auth.admin:admin']], function () {
     });
 
 
-    Route::prefix('/employees')->as('employee.')->group(function () {
-        Route::controller(App\Admin\Http\Controllers\Employee\EmployeeController::class)->group(function () {
-
-            Route::group(['middleware' => ['permission:createEmployee', 'auth:admin']], function () {
-                Route::get('/add', 'create')->name('create');
-                Route::post('/add', 'store')->name('store');
-            });
-            Route::group(['middleware' => ['permission:viewEmployee', 'auth:admin']], function () {
-                Route::get('/', 'index')->name('index');
-                Route::get('/edit/{id}', 'edit')->name('edit');
-            });
-
-            Route::group(['middleware' => ['permission:updateEmployee', 'auth:admin']], function () {
-                Route::put('/edit', 'update')->name('update');
-            });
-
-            Route::group(['middleware' => ['permission:deleteEmployee', 'auth:admin']], function () {
-                Route::delete('/delete/{id}', 'delete')->name('delete');
-            });
-            Route::get('/appraisal/{id}', 'appraisal')->name('appraisal');
-            Route::post('/appraisal/{id}', 'saveAppraisal')->name('appraisal.save');
-        });
-    });
-
     //Notification
     Route::prefix('/notifications')->as('notification.')->group(function () {
         Route::controller(App\Admin\Http\Controllers\Notification\NotificationController::class)->group(function () {
@@ -92,6 +68,31 @@ Route::group(['middleware' => ['admin.auth.admin:admin']], function () {
             Route::post('/update-device-token', 'updateDeviceToken')->name('updateDeviceToken');
             Route::get('/read-all', 'readAllNotification')->name('readAllNotification');
             Route::get('/show/{id}', 'show')->name('show');
+        });
+    });
+    
+    /*
+    Route::prefix('/employees')->as('employee.')->group(function () {
+        Route::controller(App\Admin\Http\Controllers\Employee\EmployeeController::class)->group(function () {
+
+            Route::group(['middleware' => ['permission:createEmployee', 'auth:admin']], function () {
+                Route::get('/add', 'create')->name('create');
+                Route::post('/add', 'store')->name('store');
+            });
+            Route::group(['middleware' => ['permission:viewEmployee', 'auth:admin']], function () {
+                Route::get('/', 'index')->name('index');
+                Route::get('/edit/{id}', 'edit')->name('edit');
+            });
+
+            Route::group(['middleware' => ['permission:updateEmployee', 'auth:admin']], function () {
+                Route::put('/edit', 'update')->name('update');
+            });
+
+            Route::group(['middleware' => ['permission:deleteEmployee', 'auth:admin']], function () {
+                Route::delete('/delete/{id}', 'delete')->name('delete');
+            });
+            Route::get('/appraisal/{id}', 'appraisal')->name('appraisal');
+            Route::post('/appraisal/{id}', 'saveAppraisal')->name('appraisal.save');
         });
     });
 
@@ -185,6 +186,7 @@ Route::group(['middleware' => ['admin.auth.admin:admin']], function () {
             });
         });
     });
+
     Route::prefix('/brands')->as('brand.')->group(function () {
         Route::controller(App\Admin\Http\Controllers\Brand\BrandController::class)->group(function () {
 
@@ -242,6 +244,7 @@ Route::group(['middleware' => ['admin.auth.admin:admin']], function () {
             });
         });
     });
+
     Route::prefix('/departments')->as('department.')->group(function () {
         Route::controller(App\Admin\Http\Controllers\Department\DepartmentController::class)->group(function () {
             Route::group(['middleware' => ['permission:viewDepartment', 'auth:admin']], function () {
@@ -274,8 +277,7 @@ Route::group(['middleware' => ['admin.auth.admin:admin']], function () {
             });
         });
     });
-    //***** -- Customer -- ******* //
-
+    */
 
     //***** -- Module -- ******* //
     Route::prefix('/module')->as('module.')->group(function () {
@@ -376,6 +378,76 @@ Route::group(['middleware' => ['admin.auth.admin:admin']], function () {
         });
     });
 
+    // Novel
+    Route::prefix('/novels')->as('novel.')->group(function () {
+        Route::controller(App\Admin\Http\Controllers\Novel\NovelController::class)->group(function () {
+
+            Route::group(['middleware' => ['permission:createNovel', 'auth:admin']], function () {
+                Route::get('/add', 'create')->name('create');
+                Route::post('/add', 'store')->name('store');
+            });
+            Route::group(['middleware' => ['permission:viewNovel', 'auth:admin']], function () {
+                Route::get('/', 'index')->name('index');
+                Route::get('/edit/{id}', 'edit')->name('edit');
+            });
+
+            Route::group(['middleware' => ['permission:updateNovel', 'auth:admin']], function () {
+                Route::put('/edit', 'update')->name('update');
+            });
+
+            Route::group(['middleware' => ['permission:deleteNovel', 'auth:admin']], function () {
+                Route::delete('/delete/{id}', 'delete')->name('delete');
+            });
+        });
+    });
+
+    // Novel Chapters
+    Route::prefix('/novels-chapters/{id}')->as('novel_chapter.')->group(function () {
+        Route::controller(App\Admin\Http\Controllers\NovelChapter\NovelChapterController::class)->group(function () {
+
+            Route::group(['middleware' => ['permission:createNovel', 'auth:admin']], function () {
+                Route::get('/add', 'create')->name('create');
+                Route::post('/add', 'store')->name('store');
+            });
+            Route::group(['middleware' => ['permission:viewNovel', 'auth:admin']], function () {
+                Route::get('/', 'index')->name('index');
+                Route::get('/edit/{ids}', 'edit')->name('edit');
+            });
+
+            Route::group(['middleware' => ['permission:updateNovel', 'auth:admin']], function () {
+                Route::put('/edit', 'update')->name('update');
+            });
+
+            Route::group(['middleware' => ['permission:deleteNovel', 'auth:admin']], function () {
+                Route::delete('/delete/{ids}', 'delete')->name('delete');
+            });
+        });
+    });
+
+    //Novel category
+    Route::prefix('/novels-categories')->as('novel_category.')->group(function () {
+        Route::controller(App\Admin\Http\Controllers\NovelCategory\NovelCategoryController::class)->group(function () {
+            Route::group(['middleware' => ['permission:createNovelCategory', 'auth:admin']], function () {
+                Route::get('/add', 'create')->name('create');
+                Route::post('/add', 'store')->name('store');
+            });
+            Route::group(['middleware' => ['permission:viewNovelCategory', 'auth:admin']], function () {
+                Route::get('/', 'index')->name('index');
+                Route::post('/get-by-business', 'getNovelCategoryByBusinessID')->name('getNovelCategoryByBusinessID');
+                Route::get('/edit/{id}', 'edit')->name('edit');
+            });
+
+            Route::group(['middleware' => ['permission:updateNovelCategory', 'auth:admin']], function () {
+                Route::put('/edit', 'update')->name('update');
+            });
+
+            Route::group(['middleware' => ['permission:deleteNovelCategory', 'auth:admin']], function () {
+                Route::delete('/delete/{id}', 'delete')->name('delete');
+            });
+        });
+    });
+
+    /*
     // FAQs
     Route::prefix('/faqs')->as('faq.')->group(function () {
         Route::controller(App\Admin\Http\Controllers\Faq\FaqController::class)->group(function () {
@@ -395,7 +467,8 @@ Route::group(['middleware' => ['admin.auth.admin:admin']], function () {
             });
         });
     });
-
+    */
+    
     //Settings
     Route::controller(App\Admin\Http\Controllers\Setting\SettingController::class)
         ->prefix('/settings')

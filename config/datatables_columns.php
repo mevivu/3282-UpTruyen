@@ -777,12 +777,109 @@ return [
             'addClass' => 'text-center align-middle'
         ],
     ],
+    'novel_category' => [
+        'name' => [
+            'title' => 'name',
+            'orderable' => false,
+            'addClass' => 'text-center align-middle'
+        ],
+        'is_public' => [
+            'title' => 'status',
+            'orderable' => false,
+            'addClass' => 'text-center align-middle'
+        ],
+        'created_at' => [
+            'title' => 'created_at',
+            'orderable' => false,
+            'addClass' => 'text-center align-middle',
+            'visible' => false
+        ],
+        'action' => [
+            'title' => 'action',
+            'orderable' => false,
+            'exportable' => false,
+            'printable' => false,
+            'addClass' => 'text-center align-middle'
+        ],
+    ],
     'post' => [
         'image' => [
             'title' => 'image',
             'orderable' => false,
             'addClass' => 'text-center align-middle'
         ],
+        'title' => [
+            'title' => 'title',
+            'orderable' => false,
+            'addClass' => 'text-center align-middle'
+        ],
+        'is_public' => [
+            'title' => 'status',
+            'orderable' => false,
+            'addClass' => 'text-center align-middle'
+        ],
+        'is_featured' => [
+            'title' => 'feature',
+            'orderable' => false,
+            'addClass' => 'text-center align-middle',
+            'visible' => false
+        ],
+        'created_at' => [
+            'title' => 'created_at',
+            'orderable' => false,
+            'addClass' => 'text-center align-middle',
+            'visible' => false
+        ],
+        'action' => [
+            'title' => 'action',
+            'orderable' => false,
+            'exportable' => false,
+            'printable' => false,
+            'addClass' => 'text-center align-middle'
+        ],
+    ],
+    'novel' => [
+        'image' => [
+            'title' => 'image',
+            'orderable' => false,
+            'addClass' => 'text-center align-middle'
+        ],
+        'title' => [
+            'title' => 'title',
+            'orderable' => false,
+            'addClass' => 'text-center align-middle'
+        ],
+        'list_chapter' => [
+            'list_chapter' => 'list_chapter',
+            'orderable' => false,
+            'addClass' => 'text-center align-middle'
+        ],
+        'is_public' => [
+            'title' => 'status',
+            'orderable' => false,
+            'addClass' => 'text-center align-middle'
+        ],
+        'is_featured' => [
+            'title' => 'feature',
+            'orderable' => false,
+            'addClass' => 'text-center align-middle',
+            'visible' => false
+        ],
+        'created_at' => [
+            'title' => 'created_at',
+            'orderable' => false,
+            'addClass' => 'text-center align-middle',
+            'visible' => false
+        ],
+        'action' => [
+            'title' => 'action',
+            'orderable' => false,
+            'exportable' => false,
+            'printable' => false,
+            'addClass' => 'text-center align-middle'
+        ],
+    ],
+    'novel_chapter' => [
         'title' => [
             'title' => 'title',
             'orderable' => false,

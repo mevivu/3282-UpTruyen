@@ -570,6 +570,58 @@ $data = [
         ]
     ],
     [
+        'title' => 'novel_management',
+        'routeName' => null,
+        'icon' => '<i class="ti ti-mailbox"></i>',
+        'roles' => [],
+        'permissions' =>
+        [
+            'viewNovel',
+        ],
+        'sub' => [
+            [
+                'title' => 'add',
+                'routeName' => 'admin.novel.create',
+                'icon' => '<i class="ti ti-plus"></i>',
+                'roles' => [],
+                'permissions' => ['createNovel'],
+            ],
+            [
+                'title' => 'list',
+                'routeName' => 'admin.novel.index',
+                'icon' => '<i class="ti ti-list"></i>',
+                'roles' => [],
+                'permissions' => ['viewNovel'],
+            ],
+        ]
+    ],
+    [
+        'title' => 'novel_category_management',
+        'routeName' => null,
+        'icon' => '<i class="ti ti-article"></i>',
+        'roles' => [],
+        'permissions' =>
+        [
+            'viewNovelCategory',
+        ],
+        'sub' => [
+            [
+                'title' => 'add',
+                'routeName' => 'admin.novel_category.create',
+                'icon' => '<i class="ti ti-plus"></i>',
+                'roles' => [],
+                'permissions' => ['createNovelCategory'],
+            ],
+            [
+                'title' => 'list',
+                'routeName' => 'admin.novel_category.index',
+                'icon' => '<i class="ti ti-list"></i>',
+                'roles' => [],
+                'permissions' => ['viewNovelCategory'],
+            ]
+        ]
+    ],
+    [
         'title' => 'slider_management',
         'routeName' => null,
         'icon' => '<i class="ti ti-slideshow"></i>',
